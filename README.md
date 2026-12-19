@@ -1,14 +1,14 @@
-# ProyectoLenguajesdeBasesdeDatos
-Proyecto Final para la Clase de Lenguajes de Base de Datos
+# Kisane Store Costa Rica
 
-Integrantes
+Store web application built as a final project for a database languages course, focused on relational database design and SQL.
 
-Joel Solano Robles
+## Tech stack
+- PHP
+- MySQL
 
-Robinson Corrales Rodriguez  
+## Context
+University final project (2024).
 
-Maripas Salgado Fernández
 
-Marcel Zapata Castro
 
-Joshua Alpizar
+
